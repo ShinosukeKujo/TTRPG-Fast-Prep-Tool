@@ -1,0 +1,46 @@
+{
+ "id": "faction",
+ "name": "Phe phái",
+ "slot": "faction",
+ "room": "campaign",
+ "die": "d12",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Hội Pháp Sư Tháp Ngà: muốn thu giữ mọi báu vật phép"
+  },
+  {
+   "text": "Giáo hội Bình Minh: săn lùng người chết sống lại"
+  },
+  {
+   "text": "Phường hội Bóng Đêm: buôn tin tức và đồ trộm"
+  },
+  {
+   "text": "Liên minh Thương Nhân: chỉ cần đường buôn được thông"
+  },
+  {
+   "text": "Bộ tộc Rừng Già: bảo vệ đất tổ bằng mọi giá"
+  },
+  {
+   "text": "Hội Hiệp Sĩ Hoa Hồng: danh dự trên hết, kể cả sự thật"
+  },
+  {
+   "text": "Giáo phái Mắt Rắn: chuẩn bị cho ngày thần rắn trở về"
+  },
+  {
+   "text": "Triều đình Tiên Mùa Thu: đổi chác bằng ký ức và lời hứa"
+  },
+  {
+   "text": "Đội vệ binh Hoàng gia: giữ trật tự, không quan tâm công lý"
+  },
+  {
+   "text": "Hội Thợ Săn Quái Vật: lấy tiền thưởng, không hỏi nhiều"
+  },
+  {
+   "text": "Hội đồng Người Lùn: đòi lại các mỏ đã mất"
+  },
+  {
+   "text": "Những Người Giữ Lửa: hội kín canh giữ một phong ấn cổ"
+  }
+ ]
+}

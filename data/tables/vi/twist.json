@@ -1,0 +1,100 @@
+{
+ "id": "twist",
+ "name": "Twist",
+ "slot": "twist",
+ "room": 5,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Người thuê nhóm chính là kẻ chủ mưu"
+  },
+  {
+   "text": "Phản diện chỉ là con rối của thế lực lớn hơn"
+  },
+  {
+   "text": "Kho báu thuộc về một người chơi từ kiếp trước"
+  },
+  {
+   "text": "Thứ nhóm vừa giải phóng mới là mối đe dọa thật"
+  },
+  {
+   "text": "NPC đã chết thực ra còn sống"
+  },
+  {
+   "text": "Thời gian bên ngoài đã trôi qua 10 năm"
+  },
+  {
+   "text": "Phản diện là họ hàng của một nhân vật"
+  },
+  {
+   "text": "Báu vật là giả, đồ thật đã bị lấy từ trước"
+  },
+  {
+   "text": "Phần thưởng là mồi để dẫn nhóm vào cái bẫy lớn hơn"
+  },
+  {
+   "text": "Một người trong đoàn đã bị thay bằng kẻ đội lốt"
+  },
+  {
+   "text": "Người được chôn trong mộ chưa bao giờ chết",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Cả làng đã chết từ lâu, chỉ nhóm không biết",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Lời nguyền chuyển sang người đã phá nó",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Khu rừng chính là một vị thần đang ngủ",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Người thuê nhóm là đứa trẻ bị tiên tráo đổi",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Phản diện bảo vệ rừng khỏi một thứ tệ hơn",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Kẻ đáng nghi nhất hóa ra vô tội",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Hội đồng thành phố biết hết từ đầu",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Phản diện có giấy ân xá của nhà vua",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Người cung cấp tin là kẻ phản bội",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

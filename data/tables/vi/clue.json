@@ -1,0 +1,55 @@
+{
+ "id": "clue",
+ "name": "Manh mối",
+ "slot": "clue",
+ "room": "campaign",
+ "die": "d15",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Một lá thư đóng dấu sáp có hình con mắt"
+  },
+  {
+   "text": "Mảnh bản đồ vẽ trên da, đánh dấu một ngọn tháp"
+  },
+  {
+   "text": "Đồng xu cổ in hình vị vua đã bị xóa tên"
+  },
+  {
+   "text": "Nhật ký của một tay sai ghi ngày \"đêm không trăng\""
+  },
+  {
+   "text": "Hình xăm giống nhau trên tay những kẻ bị bắt"
+  },
+  {
+   "text": "Bức tranh vẽ phản diện từ một trăm năm trước"
+  },
+  {
+   "text": "Danh sách các ngôi làng đã bị đánh dấu"
+  },
+  {
+   "text": "Một chiếc chìa khóa có khắc số 7"
+  },
+  {
+   "text": "Bài đồng dao trẻ con hát về \"người không có bóng\""
+  },
+  {
+   "text": "Viên đá quý chỉ phát sáng gần nơi phản diện từng đến"
+  },
+  {
+   "text": "Hợp đồng mua bán linh hồn ký bằng máu"
+  },
+  {
+   "text": "Biên lai mua 200 cân bạc ròng"
+  },
+  {
+   "text": "Lời khai của một nhân chứng sợ hãi"
+  },
+  {
+   "text": "Mảnh áo choàng mang huy hiệu một gia tộc"
+  },
+  {
+   "text": "Sơ đồ nghi lễ bị xé mất một góc"
+  }
+ ]
+}

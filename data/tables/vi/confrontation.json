@@ -1,0 +1,106 @@
+{
+ "id": "confrontation",
+ "name": "Hình thức đối đầu",
+ "slot": "confrontation",
+ "room": 4,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Phản diện cùng 2 nhóm tay sai"
+  },
+  {
+   "text": "Quái vật bảo hộ được phản diện cường hóa"
+  },
+  {
+   "text": "Nghi lễ đang diễn ra, phải phá trong 5 vòng"
+  },
+  {
+   "text": "Đấu tay đôi danh dự kèm cược"
+  },
+  {
+   "text": "Đợt quái tràn tới theo làn sóng"
+  },
+  {
+   "text": "Phản diện hóa thân thành dạng thứ hai"
+  },
+  {
+   "text": "Rượt đuổi: phản diện mang báu vật bỏ chạy"
+  },
+  {
+   "text": "Phản diện bắt con tin, ra điều kiện giữa trận"
+  },
+  {
+   "text": "Phản diện ngồi trên ngai, gọi người chết dậy mỗi vòng",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Trận đánh giữa hầm mộ đang sụp, mỗi vòng một hàng cột đổ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hồn ma nhập vào một thành viên trong nhóm",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Lăng mộ đóng kín, ngọn lửa cuối cùng sắp tắt",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Cây cổ thụ thức tỉnh đứng về phía phản diện",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Phản diện ẩn trong sương, chỉ lộ diện khi tấn công",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cả bầy thú vây quanh vòng đá cổ",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Trận đánh trên cây cầu dây giữa tán rừng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Đánh nhau giữa đám đông lễ hội",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Trận chiến trong tháp chuông đang điểm giờ",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Phản diện chỉ huy vệ binh bị lừa",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Sát thủ đội lốt giữa buổi lễ đăng quang",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

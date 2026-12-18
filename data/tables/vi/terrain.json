@@ -1,0 +1,106 @@
+{
+ "id": "terrain",
+ "name": "Yếu tố địa hình",
+ "slot": "terrain",
+ "room": 4,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Sàn sụp dần mỗi vòng"
+  },
+  {
+   "text": "Dung nham hoặc nước dâng cao"
+  },
+  {
+   "text": "Cột trụ có thể đẩy đổ"
+  },
+  {
+   "text": "Cầu hẹp trên vực sâu"
+  },
+  {
+   "text": "Bóng tối ma thuật, tầm nhìn hạn chế"
+  },
+  {
+   "text": "Thiết bị cơ khí kích hoạt bằng đòn bẩy"
+  },
+  {
+   "text": "Gió mạnh thổi ngã người đứng trên cao"
+  },
+  {
+   "text": "Những tấm gương phản chiếu tia phép"
+  },
+  {
+   "text": "Quan tài trượt trên sàn nghiêng làm chướng ngại",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hố chôn tập thể, rơi xuống là bị tay xác níu lại",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Đèn ma trơi bay lơ lửng, chạm vào là lạnh buốt",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Bàn thờ hút máu, mỗi vòng hồi sức cho phản diện",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Rễ cây trồi lên quấn chân",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Bãi bùn lầy làm chậm bước",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Bào tử nấm gây ảo giác",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cây đổ chắn đường, có thể trèo lên làm điểm cao",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Mái ngói trơn dưới mưa",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Xe hàng chất thùng thuốc nổ",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Đám đông hoảng loạn chen lấn",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Bánh răng khổng lồ quay nghiền",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

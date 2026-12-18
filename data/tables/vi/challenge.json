@@ -1,0 +1,126 @@
+{
+ "id": "challenge",
+ "name": "Thử thách phòng 2",
+ "slot": "challenge",
+ "room": 2,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "label": "Câu đố",
+   "text": "Bốn bức tượng phải xoay về đúng hướng theo bài thơ khắc trên tường"
+  },
+  {
+   "label": "Thương lượng",
+   "text": "Một con rồng non đòi cống phẩm để cho qua"
+  },
+  {
+   "label": "Điều tra",
+   "text": "Tìm kẻ nói dối trong 3 tù nhân bị nhốt chung"
+  },
+  {
+   "label": "Kỹ năng",
+   "text": "Vượt sàn đá chỉ an toàn khi đi theo nhịp nhạc"
+  },
+  {
+   "label": "Đạo đức",
+   "text": "Cứu một nhóm tù binh hay đuổi theo phản diện đang chạy"
+  },
+  {
+   "label": "Xã hội",
+   "text": "Giả trang để lọt vào buổi lễ của giáo phái"
+  },
+  {
+   "label": "Câu đố",
+   "text": "Bàn cờ khổng lồ: thắng ván cờ thì cửa mở"
+  },
+  {
+   "label": "Thương lượng",
+   "text": "Hai phe canh giữ đòi nhóm chọn một bên"
+  },
+  {
+   "label": "Câu đố",
+   "text": "Những chiếc bình tro phải xếp theo năm mất của người được chôn",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "label": "Xã hội",
+   "text": "Hồn ma đòi nghe lời xin lỗi thật lòng thay cho kẻ đã giết mình",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "label": "Điều tra",
+   "text": "Đọc bia mộ để tìm ra ai bị chôn nhầm chỗ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "label": "Đạo đức",
+   "text": "Lấy đồ tùy táng để mở cửa, hay tìm đường khác chậm hơn",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "label": "Thương lượng",
+   "text": "Nhân mã đòi nhóm thề không săn trong rừng này",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "label": "Câu đố",
+   "text": "Hát đúng giai điệu của loài chim để cây cầu hiện ra",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "label": "Kỹ năng",
+   "text": "Bám theo dấu vết của con hươu trắng trước khi trời tối",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "label": "Xã hội",
+   "text": "Dự yến tiệc tiên mà không được nói dối lần nào",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "label": "Điều tra",
+   "text": "Lần theo chuỗi thư nặc danh qua ba khu phố",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "label": "Xã hội",
+   "text": "Dạ hội hóa trang, tìm kẻ đeo mặt nạ bạc",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "label": "Thương lượng",
+   "text": "Thuyết phục hội đồng thương nhân mở kho",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "label": "Kỹ năng",
+   "text": "Leo qua mái nhà dưới mưa mà không làm ai thức dậy",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

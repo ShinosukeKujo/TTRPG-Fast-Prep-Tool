@@ -1,0 +1,100 @@
+{
+ "id": "npc",
+ "name": "NPC",
+ "slot": "npc",
+ "room": "common",
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Bà lão bán thuốc biết nhiều hơn những gì bà nói"
+  },
+  {
+   "text": "Cậu học việc pháp sư hay khoe khoang"
+  },
+  {
+   "text": "Người lính đào ngũ mang theo bí mật"
+  },
+  {
+   "text": "Nữ thợ săn tiền thưởng cũng săn cùng mục tiêu"
+  },
+  {
+   "text": "Thầy tu trẻ nghi ngờ đức tin của mình"
+  },
+  {
+   "text": "Gã bán rong nói nhiều, giá cắt cổ"
+  },
+  {
+   "text": "Đứa trẻ mồ côi tinh ranh làm chỉ điểm"
+  },
+  {
+   "text": "Học giả già nghiên cứu chữ cổ, sợ bóng tối"
+  },
+  {
+   "text": "Người lùn thợ mỏ tìm em trai mất tích"
+  },
+  {
+   "text": "Ca sĩ lang thang thuộc mọi tin đồn"
+  },
+  {
+   "text": "Người gác mộ say rượu, nghe được tiếng người chết",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Thầy trừ tà đã mất phép vì phạm giới",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hồn ma cô dâu chỉ nói được bằng câu đố",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Tiều phu câm, chỉ đường bằng cách khắc vào thân cây",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Thiếu nữ elf bị đuổi khỏi bộ tộc",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Ông lão ẩn sĩ nói chuyện với quạ",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cô hầu quán trọ là tai mắt của phường trộm",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Viên đội trưởng vệ binh trung thực đến mức nguy hiểm",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Gã quý tộc sa cơ còn giữ chìa khóa nhà cũ",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Thợ khóa tài giỏi đang mắc nợ",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "obstacle",
+ "name": "Vì sao lối vào bị chặn",
+ "slot": "obstacle",
+ "room": 1,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Cửa cần mật khẩu bằng tiếng cổ"
+  },
+  {
+   "text": "Cầu treo đã bị cắt"
+  },
+  {
+   "text": "Lối vào ngập nước, phải lặn"
+  },
+  {
+   "text": "Hàng rào gai độc mọc kín"
+  },
+  {
+   "text": "Cửa chỉ mở khi trăng lên"
+  },
+  {
+   "text": "Hành lang có bẫy phi tiêu dày đặc"
+  },
+  {
+   "text": "Lối vào nằm sau một thác nước"
+  },
+  {
+   "text": "Cửa khóa bằng ba ổ, chìa ở ba nơi khác nhau"
+  },
+  {
+   "text": "Phiến đá mộ nặng tới mức phải bốn người cùng đẩy",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Cửa chỉ mở cho người mang đồ tùy táng",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hành lang đầy khí độc từ quan tài vỡ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Ấn phong của giáo hội dán kín, phá ấn sẽ báo động",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Rễ cây quấn chặt, chỉ nhả ra khi được hát ru",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Vòng nấm tiên kéo kẻ đi qua sang nơi khác",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Lối mòn đổi hướng mỗi khi có người quay lưng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Đầm lầy dâng nước theo con nước",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cổng sắt chỉ mở cho xe có giấy thông hành",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Lối vào nằm trong nhà một người không muốn bị làm phiền",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Giờ giới nghiêm, cả khu bị phong tỏa",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Cống ngầm bị chặn bởi song sắt hoen gỉ",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

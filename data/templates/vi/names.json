@@ -1,0 +1,17 @@
+{
+  "_ghi_chu": "Tên dungeon = nơi chốn (theo môi trường) + phần đuôi.",
+  "places": {
+    "any": ["Hầm Ngục", "Đền Thờ", "Pháo Đài", "Mê Cung", "Hang Động", "Thánh Đường"],
+    "crypt": ["Hầm Mộ", "Lăng Mộ", "Nghĩa Trang", "Hầm Hài Cốt", "Nhà Mồ", "Ngôi Mộ Cổ"],
+    "forest": ["Rừng Sâu", "Lùm Cây", "Đền Rêu", "Cây Cổ Thụ", "Thung Lũng Sương", "Vòng Đá"],
+    "city": ["Cống Ngầm", "Biệt Thự", "Hội Quán", "Tháp Chuông", "Chợ Đêm", "Dinh Thự"],
+    "sea": ["Vịnh Đá Ngầm", "Hang Hải Tặc", "Xác Tàu", "Ngọn Hải Đăng", "Đảo Ẩn", "Đền Dưới Nước"],
+    "underdark": ["Hang Tinh Thể", "Vực Tơ Nhện", "Thành Ngầm", "Rừng Nấm", "Hồ Ngầm", "Đường Hầm"],
+    "planar": ["Cổng Giữa Hai Cõi", "Tháp Lơ Lửng", "Đảo Trôi", "Mê Cung Gương", "Thành Phố Đồng Thau", "Khu Vườn Vô Tận"]
+  },
+  "epithets": [
+    "Ngập Nước", "Của Giáo Phái Ếch", "Tiếng Thì Thầm", "Bị Lãng Quên", "Trăng Máu", "Không Lối Về",
+    "Của Vị Vua Câm", "Ngàn Mắt", "Sương Tím", "Lửa Lạnh", "Của Kẻ Phản Bội", "Bóng Đêm Vĩnh Cửu",
+    "Chuông Vỡ", "Hoa Gai", "Của Người Không Bóng", "Xương Trắng"
+  ]
+}

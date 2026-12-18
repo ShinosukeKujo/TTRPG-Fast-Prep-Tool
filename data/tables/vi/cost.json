@@ -1,0 +1,100 @@
+{
+ "id": "cost",
+ "name": "Cái giá cho nhóm",
+ "slot": "cost",
+ "room": 3,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Mất một vật phẩm quan trọng"
+  },
+  {
+   "text": "Mỗi người mất 1 lần hồi phục (Hit Die hoặc tương đương)"
+  },
+  {
+   "text": "Đồng hồ mối đe dọa tiến 2 nấc"
+  },
+  {
+   "text": "Nhóm bị chia khi vào phòng 4"
+  },
+  {
+   "text": "Một người chơi bị bất lợi một chỉ số tới hết dungeon"
+  },
+  {
+   "text": "Không thể nghỉ ngắn trước phòng 4"
+  },
+  {
+   "text": "Một NPC đồng hành bị bắt làm con tin"
+  },
+  {
+   "text": "Phản diện biết điểm yếu của một nhân vật"
+  },
+  {
+   "text": "Mất nửa số tiền và đồ tiếp tế"
+  },
+  {
+   "text": "Một bí mật của nhóm bị lộ cho phe khác"
+  },
+  {
+   "text": "Một người bị ám, nghe tiếng thì thầm tới hết dungeon",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Đuốc tắt hết, chỉ còn ánh sáng phép",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Một nhân vật già đi mười tuổi",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Lạc đường: tốn thêm nửa ngày đi bộ",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Một nhân vật quên mất tên thật của mình",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Bầy thú hoang bám theo cả nhóm",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Bị treo thưởng, vệ binh nhận ra mặt",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Mất chỗ dựa: người bảo trợ cắt đứt liên lạc",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Phải nợ ân tình phường hội trộm cắp",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Nhà trọ của nhóm bị đốt",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

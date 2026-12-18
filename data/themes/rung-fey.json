@@ -1,0 +1,118 @@
+{
+ "id": "rung-fey",
+ "name": "Rừng Fey",
+ "color": "#3f8f4f",
+ "icon": "🍄",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Cây cầu chỉ hiện ra khi có người hát",
+   "room": 1
+  },
+  {
+   "text": "Quỷ lùn gác cổng đòi biết một tên thật",
+   "room": 1
+  },
+  {
+   "text": "Vòng nấm tiên kéo khách vào thế giới khác",
+   "room": 1
+  },
+  {
+   "text": "Đố chữ với nhân sư mặt cáo",
+   "room": 2
+  },
+  {
+   "text": "Dự yến tiệc tiên mà không được ăn gì",
+   "room": 2
+  },
+  {
+   "text": "Hòa giải hai triều đình Xuân và Thu",
+   "room": 2
+  },
+  {
+   "text": "Thời gian lệch, một đêm bằng một năm bên ngoài",
+   "room": 3
+  },
+  {
+   "text": "Một nhân vật bị đổi giọng nói lấy một chiếc lá",
+   "room": 3
+  },
+  {
+   "text": "Lối về biến mất sau lưng",
+   "room": 3
+  },
+  {
+   "text": "Nữ hoàng gai góc trong cung điện hoa",
+   "room": 4
+  },
+  {
+   "text": "Ba chị em hag",
+   "room": 4
+  },
+  {
+   "text": "Hươu thần cổ thụ bị ô uế",
+   "room": 4
+  },
+  {
+   "text": "Hạt giống cây ước nguyện",
+   "room": 5
+  },
+  {
+   "text": "Một ân huệ của tiên tộc",
+   "room": 5
+  },
+  {
+   "text": "Người thuê nhóm là đứa trẻ bị tiên tráo đổi",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "quỷ lùn",
+   "hag",
+   "hươu thần",
+   "tiên tí hon",
+   "dryad",
+   "sói bóng"
+  ],
+  "dia_diem": [
+   "vòng nấm tiên",
+   "cung điện hoa",
+   "cây cầu cầu vồng",
+   "hồ gương",
+   "rừng sương",
+   "gốc sồi cổ"
+  ],
+  "ly_do": [
+   "một lời hứa bị phá vỡ",
+   "triều đình Thu muốn chiếm mùa Xuân",
+   "tên thật của nữ hoàng bị lộ",
+   "đứa trẻ bị tráo đổi muốn về nhà",
+   "giao kèo trăm năm sắp hết hạn",
+   "hươu thần bị ô uế"
+  ],
+  "vat_pham": [
+   "hạt giống ước nguyện",
+   "chiếc lá vàng",
+   "sợi tóc của nữ hoàng",
+   "bình sương sớm",
+   "vương miện gai",
+   "tiếng cười bị đánh cắp"
+  ],
+  "nhan_vat": [
+   "nữ hoàng gai góc",
+   "sứ giả mùa Thu",
+   "đứa trẻ bị tráo đổi",
+   "nhân sư mặt cáo",
+   "người đốn củi lạc",
+   "hiệp sĩ cỏ"
+  ],
+  "hien_tuong": [
+   "thời gian chậm lại",
+   "hoa nở ngược mùa",
+   "mọi lối mòn đổi hướng",
+   "tiếng chuông bạc vang lên",
+   "trời đổ mưa cánh hoa"
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "bang-gia",
+ "name": "Băng giá phương Bắc",
+ "color": "#5f9fc4",
+ "icon": "❄️",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Gấu tuyết canh cửa hang",
+   "room": 1
+  },
+  {
+   "text": "Cổng băng chỉ tan bằng lửa thật",
+   "room": 1
+  },
+  {
+   "text": "Người khổng lồ băng ngồi chặn đèo",
+   "room": 1
+  },
+  {
+   "text": "Kể một bản trường ca để được trưởng làng tin",
+   "room": 2
+  },
+  {
+   "text": "Dò đường qua mặt hồ băng mỏng",
+   "room": 2
+  },
+  {
+   "text": "Hòa giải hai gia tộc trong mùa đói",
+   "room": 2
+  },
+  {
+   "text": "Lở tuyết",
+   "room": 3
+  },
+  {
+   "text": "Đêm cực dài, quái vật ra săn",
+   "room": 3
+  },
+  {
+   "text": "Người dẫn đường đông cứng, không tỉnh lại",
+   "room": 3
+  },
+  {
+   "text": "Rồng trắng trên đỉnh núi",
+   "room": 4
+  },
+  {
+   "text": "Linh hồn bão tuyết",
+   "room": 4
+  },
+  {
+   "text": "Chiến binh xác sống từ con tàu kẹt trong băng",
+   "room": 4
+  },
+  {
+   "text": "Chiếc rìu của vị vua cổ",
+   "room": 5
+  },
+  {
+   "text": "Ngọn lửa vĩnh cửu sưởi cả làng",
+   "room": 5
+  },
+  {
+   "text": "Mùa xuân không đến vì có kẻ đánh cắp mặt trời",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "gấu tuyết",
+   "người khổng lồ băng",
+   "rồng trắng",
+   "sói tuyết",
+   "linh hồn bão",
+   "xác sống băng"
+  ],
+  "dia_diem": [
+   "đèo núi",
+   "hồ băng",
+   "hang băng",
+   "làng chài phương Bắc",
+   "con tàu kẹt trong băng",
+   "đền lửa"
+  ],
+  "ly_do": [
+   "mùa xuân không đến",
+   "ngọn lửa vĩnh cửu sắp tắt",
+   "hai gia tộc tranh nhau kho lương",
+   "vị vua cổ đòi lại chiếc rìu",
+   "đêm cực dài đã bắt đầu",
+   "ai đó đánh cắp mặt trời"
+  ],
+  "vat_pham": [
+   "chiếc rìu cổ",
+   "ngọn lửa vĩnh cửu",
+   "tù và bằng ngà",
+   "áo lông sói trắng",
+   "viên đá mặt trời",
+   "bản trường ca khắc gỗ"
+  ],
+  "nhan_vat": [
+   "trưởng làng",
+   "nữ tiên tri mù",
+   "thợ săn sói",
+   "thuyền trưởng mắc kẹt",
+   "skald lang thang",
+   "đứa trẻ sinh trong bão"
+  ],
+  "hien_tuong": [
+   "lở tuyết",
+   "bão tuyết trắng xóa",
+   "cực quang đỏ",
+   "mặt hồ nứt toác",
+   "đêm dài không dứt"
+  ]
+ }
+}

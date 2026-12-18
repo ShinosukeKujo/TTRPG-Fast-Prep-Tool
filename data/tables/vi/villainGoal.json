@@ -1,0 +1,100 @@
+{
+ "id": "villainGoal",
+ "name": "Phản diện muốn gì",
+ "slot": "villainGoal",
+ "room": "common",
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Hồi sinh một vị thần đã chết"
+  },
+  {
+   "text": "Trả thù dòng họ đã phản bội hắn"
+  },
+  {
+   "text": "Chiếm một nguồn phép thuật"
+  },
+  {
+   "text": "Thoát khỏi lời nguyền"
+  },
+  {
+   "text": "Mở cổng sang mặt phẳng khác"
+  },
+  {
+   "text": "Bảo vệ thứ hắn yêu, bằng mọi giá"
+  },
+  {
+   "text": "Chứng minh mình đúng trước người thầy cũ"
+  },
+  {
+   "text": "Đánh cắp tên thật của một thực thể cổ xưa"
+  },
+  {
+   "text": "Gom đủ ba mảnh của một chiếc vương miện vỡ"
+  },
+  {
+   "text": "Đổi một linh hồn lấy sự bất tử"
+  },
+  {
+   "text": "Đánh thức đạo quân người chết dưới nghĩa địa",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Tìm lại người yêu đã chết bằng mọi nghi lễ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Khắc tên mình vào sổ của thần chết thay cho kẻ khác",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Biến cả khu rừng thành vương quốc riêng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Làm cho mùa đông không bao giờ dứt",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Trói một vị thần rừng để hút sức mạnh",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Nắm trọn hội đồng thành phố",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Gây bạo loạn để che một vụ trộm lớn",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Xóa sạch bằng chứng về tội ác năm xưa",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Đưa một vị vua bù nhìn lên ngai",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

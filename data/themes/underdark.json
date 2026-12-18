@@ -1,0 +1,118 @@
+{
+ "id": "underdark",
+ "name": "Underdark",
+ "color": "#4b4b8f",
+ "icon": "🕷️",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Đội tuần tra drow",
+   "room": 1
+  },
+  {
+   "text": "Nấm khổng lồ phun bào tử",
+   "room": 1
+  },
+  {
+   "text": "Vực sâu chỉ có tơ nhện bắc qua",
+   "room": 1
+  },
+  {
+   "text": "Giao dịch ở chợ đen của duergar",
+   "room": 2
+  },
+  {
+   "text": "Giải mã chữ khắc của mind flayer",
+   "room": 2
+  },
+  {
+   "text": "Dò đường trong bóng tối hoàn toàn bằng âm thanh",
+   "room": 2
+  },
+  {
+   "text": "Hang sập, nước ngầm dâng",
+   "room": 3
+  },
+  {
+   "text": "Người dẫn đường đã bị điều khiển não",
+   "room": 3
+  },
+  {
+   "text": "Ánh sáng thu hút bầy hook horror",
+   "room": 3
+  },
+  {
+   "text": "Beholder trong hang tinh thể",
+   "room": 4
+  },
+  {
+   "text": "Nữ tu nhện drow và con nhện khổng lồ",
+   "room": 4
+  },
+  {
+   "text": "Mind flayer cùng đám nô lệ",
+   "room": 4
+  },
+  {
+   "text": "Viên tinh thể lưu ký ức của thành cổ",
+   "room": 5
+  },
+  {
+   "text": "Lối lên mặt đất ở chỗ không ngờ",
+   "room": 5
+  },
+  {
+   "text": "Một thành phố ngầm đang chuẩn bị xâm lược mặt đất",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "drow",
+   "duergar",
+   "nhện khổng lồ",
+   "hook horror",
+   "mind flayer",
+   "beholder"
+  ],
+  "dia_diem": [
+   "hang tinh thể",
+   "chợ đen ngầm",
+   "vực tơ nhện",
+   "hồ ngầm",
+   "thành cổ",
+   "rừng nấm"
+  ],
+  "ly_do": [
+   "nữ tu nhện cần vật hiến tế",
+   "thành phố ngầm chuẩn bị xâm lược mặt đất",
+   "mạch nước ngầm bị nhiễm độc",
+   "người dẫn đường bị điều khiển não",
+   "tinh thể cổ đang vỡ",
+   "nô lệ đang nổi dậy"
+  ],
+  "vat_pham": [
+   "tinh thể ký ức",
+   "nấm phát sáng",
+   "bản đồ đường hầm",
+   "mặt nạ drow",
+   "viên ngọc mắt",
+   "chìa khóa bằng xương"
+  ],
+  "nhan_vat": [
+   "nữ tu nhện",
+   "thương nhân duergar",
+   "nô lệ bỏ trốn",
+   "nhà thám hiểm mất trí",
+   "drow phản bội",
+   "người lùn sâu"
+  ],
+  "hien_tuong": [
+   "hang sập",
+   "bào tử nấm bay kín",
+   "bóng tối tuyệt đối",
+   "nước ngầm dâng",
+   "tiếng vọng thì thầm trong đầu"
+  ]
+ }
+}

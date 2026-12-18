@@ -1,0 +1,118 @@
+{
+ "id": "sa-mac",
+ "name": "Sa mạc và lăng mộ",
+ "color": "#c08a3e",
+ "icon": "🏜️",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Tượng nhân sư đặt câu hỏi",
+   "room": 1
+  },
+  {
+   "text": "Bão cát che kín lối vào",
+   "room": 1
+  },
+  {
+   "text": "Bộ lạc du mục đòi lệ phí bằng nước",
+   "room": 1
+  },
+  {
+   "text": "Đặt vật lên cân cho bằng một chiếc lông vũ",
+   "room": 2
+  },
+  {
+   "text": "Bản đồ sao trên trần lăng",
+   "room": 2
+  },
+  {
+   "text": "Thương lượng với djinn bị trói",
+   "room": 2
+  },
+  {
+   "text": "Cát lún và sàn trượt",
+   "room": 3
+  },
+  {
+   "text": "Lời nguyền của pharaoh",
+   "room": 3
+  },
+  {
+   "text": "Bình nước mang theo cạn sạch",
+   "room": 3
+  },
+  {
+   "text": "Mummy lord thức giấc",
+   "room": 4
+  },
+  {
+   "text": "Bọ hung khổng lồ cùng cả đàn",
+   "room": 4
+  },
+  {
+   "text": "Đền thờ thần rắn",
+   "room": 4
+  },
+  {
+   "text": "Đèn thần với ba điều ước có điều kiện",
+   "room": 5
+  },
+  {
+   "text": "Mặt nạ vàng của nhà vua",
+   "room": 5
+  },
+  {
+   "text": "Pharaoh vẫn sống trong một thân xác khác",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "xác ướp",
+   "bọ hung khổng lồ",
+   "nhân sư",
+   "djinn",
+   "rắn cát",
+   "bọ cạp khổng lồ"
+  ],
+  "dia_diem": [
+   "lăng mộ",
+   "đền thần rắn",
+   "ốc đảo",
+   "kim tự tháp",
+   "thành cổ vùi cát",
+   "giếng sa mạc"
+  ],
+  "ly_do": [
+   "lời nguyền của pharaoh",
+   "djinn muốn được tự do",
+   "ốc đảo đang cạn",
+   "mộ vua bị đào trộm",
+   "nghi lễ hồi sinh sắp xong",
+   "bộ lạc bị phản bội"
+  ],
+  "vat_pham": [
+   "đèn thần",
+   "mặt nạ vàng",
+   "chiếc cân lông vũ",
+   "bình nước thánh",
+   "cuộn giấy cói",
+   "con dấu bọ hung"
+  ],
+  "nhan_vat": [
+   "thủ lĩnh du mục",
+   "thầy tế rắn",
+   "nhà khảo cổ",
+   "djinn bị trói",
+   "người dẫn đường lạc đà",
+   "nữ hoàng ướp xác"
+  ],
+  "hien_tuong": [
+   "bão cát nổi",
+   "cát lún mở ra",
+   "mặt trời đứng bóng",
+   "tường lăng chảy cát",
+   "ảo ảnh ốc đảo"
+  ]
+ }
+}

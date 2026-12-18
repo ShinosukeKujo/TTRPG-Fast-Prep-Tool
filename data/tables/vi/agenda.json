@@ -1,0 +1,40 @@
+{
+ "id": "agenda",
+ "name": "Lịch trình của BBEG",
+ "slot": "agenda",
+ "room": "campaign",
+ "die": "d10",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Gom tay sai và tiền bạc trong bóng tối"
+  },
+  {
+   "text": "Đánh cắp chìa khóa đầu tiên của phong ấn"
+  },
+  {
+   "text": "Mua chuộc một phe phái lớn"
+  },
+  {
+   "text": "Thủ tiêu những người biết bí mật của hắn"
+  },
+  {
+   "text": "Chiếm một pháo đài làm căn cứ"
+  },
+  {
+   "text": "Gieo nỗi sợ để dân chúng tự đầu hàng"
+  },
+  {
+   "text": "Đánh thức một đồng minh cổ xưa"
+  },
+  {
+   "text": "Tráo người của hắn vào hội đồng"
+  },
+  {
+   "text": "Hoàn tất nghi lễ vào đêm trăng máu"
+  },
+  {
+   "text": "Lộ diện và đòi cả vương quốc cúi đầu"
+  }
+ ]
+}

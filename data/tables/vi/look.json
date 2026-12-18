@@ -1,0 +1,106 @@
+{
+ "id": "look",
+ "name": "Vẻ ngoài môi trường",
+ "slot": "look",
+ "room": "common",
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Ngập nước, rêu phát sáng xanh lục"
+  },
+  {
+   "text": "Đổ nát, trần sắp sập"
+  },
+  {
+   "text": "Băng giá, gió hú qua khe đá"
+  },
+  {
+   "text": "Đền thờ phủ mạng nhện"
+  },
+  {
+   "text": "Xưởng máy của người lùn bỏ hoang"
+  },
+  {
+   "text": "Khu rừng sống, cây di chuyển"
+  },
+  {
+   "text": "Tường khắc chữ cổ phát sáng khi có người nói"
+  },
+  {
+   "text": "Không khí đặc mùi nhang trầm và máu khô"
+  },
+  {
+   "text": "Hành lang xếp đầy hũ tro có tên khắc dở",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hầm mộ hình xoắn ốc, càng xuống càng lạnh",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hốc tường chất sọ người, mắt sọ nhìn theo khách",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Sàn đá phủ bụi xương trắng mịn như tuyết",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Rễ cây khổng lồ tạo thành mê cung có mái",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Sương mù tím, tiếng chuông gió không rõ nguồn",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Thung lũng nấm phát sáng cao quá đầu người",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cây cổ thụ rỗng ruột chứa cả một ngôi làng bỏ hoang",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Mạng cống ngầm dưới phố, nước ngang gối",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Biệt thự quý tộc khóa kín, đồ đạc phủ vải trắng",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Khu chợ đêm đầy đèn lồng đỏ và lối hẻm",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Tháp chuông cũ với bánh răng khổng lồ còn quay",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

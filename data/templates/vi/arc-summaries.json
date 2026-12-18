@@ -1,0 +1,23 @@
+{
+  "_ghi_chu": "Tóm tắt arc của long campaign (fractal 5 vai trò). Biến: {villain}, {villainGoal}, {lieutenant}, {faction}, {agenda}.",
+  "entrance": [
+    "Nhóm bị cuốn vào khi {lieutenant} xuất hiện ở vùng đất của họ. Trong bóng tối, {villain} bắt đầu: {agenda}.",
+    "Một biến cố nhỏ hóa ra là bước đầu trong kế hoạch của {villain}: {agenda}. Nhóm chạm mặt {lieutenant}."
+  ],
+  "puzzle": [
+    "Nhóm tìm hiểu bí ẩn: vì sao {villain} muốn {villainGoal}? {faction} biết một phần sự thật nhưng đòi giá.",
+    "Các manh mối dẫn tới {faction}. Trong khi đó {villain} tiếp tục: {agenda}."
+  ],
+  "setback": [
+    "{villain} thắng một ván lớn: {agenda}. {lieutenant} đánh trúng điểm yếu của nhóm.",
+    "Phản bội: {faction} quay lưng với nhóm. {villain} tiến gần mục tiêu: {villainGoal}."
+  ],
+  "climax": [
+    "Trận chiến quyết định với {villain} khi hắn sắp {villainGoal}. Nhóm cần {faction} đứng về phía mình.",
+    "{villain} lộ diện hoàn toàn: {agenda}. Mọi phe phải chọn bên."
+  ],
+  "reward": [
+    "Sau chiến thắng, sự thật về {villain} lộ ra và thế giới thay đổi. {faction} đòi phần của mình.",
+    "Hậu quả: thứ {villain} để lại mở ra một bí ẩn mới. {lieutenant} vẫn còn ngoài kia."
+  ]
+}

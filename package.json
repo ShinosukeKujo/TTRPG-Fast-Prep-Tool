@@ -1,0 +1,30 @@
+{
+  "name": "ttrpg-fast-prep-tool",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Công cụ chuẩn bị nhanh session TTRPG theo công thức 5 Room Dungeon (oneshot, short campaign, long campaign).",
+  "type": "module",
+  "scripts": {
+    "start": "vite --open",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check-data": "node scripts/check-data.ts",
+    "build:preview": "VITE_STATIC=1 vite build --base ./ --outDir dist-preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

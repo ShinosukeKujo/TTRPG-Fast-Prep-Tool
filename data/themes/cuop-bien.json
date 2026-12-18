@@ -1,0 +1,118 @@
+{
+ "id": "cuop-bien",
+ "name": "Cướp biển và biển cả",
+ "color": "#1f6f8b",
+ "icon": "🏴‍☠️",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Tàu tuần tra hải quân chặn cửa vịnh",
+   "room": 1
+  },
+  {
+   "text": "Nàng tiên cá đòi một bài hát để mở luồng đá ngầm",
+   "room": 1
+  },
+  {
+   "text": "Bầy cua khổng lồ canh bãi cát",
+   "room": 1
+  },
+  {
+   "text": "Đánh bạc với thuyền trưởng ma",
+   "room": 2
+  },
+  {
+   "text": "Đọc bản đồ sao để tìm hòn đảo ẩn",
+   "room": 2
+  },
+  {
+   "text": "Thương lượng với băng hải tặc đối thủ",
+   "room": 2
+  },
+  {
+   "text": "Thủy thủ nổi loạn cướp xuồng",
+   "room": 3
+  },
+  {
+   "text": "Bão nổi, tàu mắc cạn",
+   "room": 3
+  },
+  {
+   "text": "Ai chạm vào kho báu sẽ hóa san hô dần",
+   "room": 3
+  },
+  {
+   "text": "Kraken quấn lấy thân tàu",
+   "room": 4
+  },
+  {
+   "text": "Đấu kiếm trên cột buồm với thuyền trưởng đối thủ",
+   "room": 4
+  },
+  {
+   "text": "Linh mục biển sâu gọi thủy quái",
+   "room": 4
+  },
+  {
+   "text": "La bàn chỉ tới điều người cầm mong muốn nhất",
+   "room": 5
+  },
+  {
+   "text": "Bản đồ dẫn tới nghĩa địa tàu",
+   "room": 5
+  },
+  {
+   "text": "Thuyền trưởng mất tích là cha của một nhân vật",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "kraken",
+   "tiên cá",
+   "cua khổng lồ",
+   "sahuagin",
+   "rắn biển",
+   "thủy thủ ma"
+  ],
+  "dia_diem": [
+   "vịnh đá ngầm",
+   "nghĩa địa tàu",
+   "hang hải tặc",
+   "cầu cảng",
+   "hòn đảo ẩn",
+   "boong tàu"
+  ],
+  "ly_do": [
+   "kho báu bị nguyền",
+   "thuyền trưởng ma chưa trả được nợ",
+   "hải quân treo thưởng",
+   "thủy triều đen sắp lên",
+   "bản đồ bị chia làm ba",
+   "lời thề với thần biển"
+  ],
+  "vat_pham": [
+   "la bàn",
+   "bản đồ sao",
+   "rương vàng",
+   "chiếc móc sắt",
+   "vỏ ốc biết hát",
+   "chai rum cổ"
+  ],
+  "nhan_vat": [
+   "thuyền trưởng ma",
+   "hoa tiêu mù",
+   "đô đốc hải quân",
+   "bà chủ quán cảng",
+   "cậu bé chạy giấy",
+   "linh mục biển sâu"
+  ],
+  "hien_tuong": [
+   "bão nổi",
+   "sương biển phủ kín",
+   "thủy triều rút bất thường",
+   "biển phát sáng xanh",
+   "sóng thần"
+  ]
+ }
+}

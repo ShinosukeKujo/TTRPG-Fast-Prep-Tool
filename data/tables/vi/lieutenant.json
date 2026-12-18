@@ -1,0 +1,46 @@
+{
+ "id": "lieutenant",
+ "name": "Tay sai",
+ "slot": "lieutenant",
+ "room": "campaign",
+ "die": "d12",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Ser Corvin, hiệp sĩ áo đen trung thành đến mù quáng"
+  },
+  {
+   "text": "Mira Hai Mặt, gián điệp đội lốt"
+  },
+  {
+   "text": "Grull, gã khổng lồ lai bị xích bằng lời hứa"
+  },
+  {
+   "text": "Sư thầy Thanh Ảnh, người chép bùa cho phản diện"
+  },
+  {
+   "text": "Vex, pháp sư lửa trẻ tuổi khao khát được công nhận"
+  },
+  {
+   "text": "Bà Ba Mắt, thầy bói nhìn thấy các con đường"
+  },
+  {
+   "text": "Thuyền trưởng Rook, kẻ buôn lậu chở hàng cho phản diện"
+  },
+  {
+   "text": "Lysa, nữ thợ săn từng là bạn của một nhân vật"
+  },
+  {
+   "text": "Kẻ Đếm Xương, ác linh giữ sổ sách"
+  },
+  {
+   "text": "Cặp song sinh Hắc – Bạch, không bao giờ xuất hiện cùng lúc"
+  },
+  {
+   "text": "Draven, cựu đội trưởng vệ binh bị đuổi"
+  },
+  {
+   "text": "Mẹ Nhện, thủ lĩnh mạng lưới tin tức"
+  }
+ ]
+}

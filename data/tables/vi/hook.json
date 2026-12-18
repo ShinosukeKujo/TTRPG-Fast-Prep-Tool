@@ -1,0 +1,106 @@
+{
+ "id": "hook",
+ "name": "Hook",
+ "slot": "hook",
+ "room": "common",
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Một đứa trẻ mất tích, để lại hình vẽ lối vào"
+  },
+  {
+   "text": "Hợp đồng từ hội thương nhân, trả trước một nửa"
+  },
+  {
+   "text": "Bản đồ kho báu thắng được trong ván bài"
+  },
+  {
+   "text": "Ác mộng chung của cả làng suốt bảy đêm"
+  },
+  {
+   "text": "Một đồng đội cũ gửi thư cầu cứu, nét chữ run rẩy"
+  },
+  {
+   "text": "Nhóm bị vu oan và phải tìm bằng chứng"
+  },
+  {
+   "text": "Một vị khách lạ trả bằng đồng xu cổ không ai nhận ra"
+  },
+  {
+   "text": "Lời tiên tri nhắc tên một nhân vật trong nhóm"
+  },
+  {
+   "text": "Mộ của vị anh hùng địa phương bị đào trộm đêm qua",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Chuông nhà nguyện tự rung lúc nửa đêm, người gác mộ biến mất",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Thầy tu nhờ đưa hài cốt một vị thánh về nơi yên nghỉ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Xác chết trong làng thức dậy và đi về cùng một hướng",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Tiều phu kể về khu rừng nuốt mất đường mòn",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Thợ săn mang về một chiếc sừng phát sáng và cơn sốt lạ",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Cả đàn chim bay ngược hướng gió suốt ba ngày",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Một cô gái tự xưng là con của thần rừng cần người hộ tống",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Chủ quán trọ bị mất sổ nợ ghi tên nửa thành phố",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Lính gác thành treo thưởng cho ai tìm được kẻ trộm ấn tín",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Một quý tộc muốn thuê người âm thầm điều tra người thừa kế",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Hầm rượu dưới phố chợ vừa sập, để lộ một cánh cửa đá",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}
