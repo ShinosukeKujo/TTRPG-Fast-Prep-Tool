@@ -26,6 +26,7 @@ Không cần Internet, không cần tài khoản. Các lệnh khác:
 npm test             # kiểm thử lõi (sinh dungeon, kéo thả, adapter, campaign, xuất file)
 npm run check-data   # kiểm tra thư mục data/, báo file và dòng bị lỗi
 npm run build        # kiểm tra kiểu + đóng gói; chạy lại bằng npm run preview
+npm run build:preview  # bản xem thử tĩnh không cần server (dữ liệu đóng gói sẵn, lưu trong trình duyệt)
 ```
 
 ## Dùng

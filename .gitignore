@@ -5,3 +5,4 @@ data/saves/*
 data/prefs.json
 data/my-cards.json
 .DS_Store
+dist-preview

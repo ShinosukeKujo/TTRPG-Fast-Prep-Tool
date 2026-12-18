@@ -10,7 +10,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "check-data": "node scripts/check-data.ts"
+    "check-data": "node scripts/check-data.ts",
+    "build:preview": "VITE_STATIC=1 vite build --base ./ --outDir dist-preview"
   },
   "license": "MIT",
   "dependencies": {
