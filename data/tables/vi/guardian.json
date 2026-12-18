@@ -1,0 +1,106 @@
+{
+ "id": "guardian",
+ "name": "Người gác",
+ "slot": "guardian",
+ "room": 1,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Golem đá chỉ cho người mang ấn ký đi qua"
+  },
+  {
+   "text": "Toán cướp đang chiếm lối vào"
+  },
+  {
+   "text": "Một con mimic giả làm cửa"
+  },
+  {
+   "text": "Hồn ma người gác cũ, vẫn làm nhiệm vụ"
+  },
+  {
+   "text": "Lính tuần của phe đối địch"
+  },
+  {
+   "text": "Bầy thú hoang bị phản diện điều khiển"
+  },
+  {
+   "text": "Bức tượng biết nói ra câu hỏi cho từng người"
+  },
+  {
+   "text": "Một người lính đánh thuê chờ được trả giá cao hơn"
+  },
+  {
+   "text": "Bộ xương hiệp sĩ đứng gác, kiếm chống xuống đất",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Đàn quạ đen trên cổng nghĩa trang kêu báo động",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Chó săn ma đi tuần quanh lăng mộ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Xác ướp người giữ đền bị trói vào cửa",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Gấu cú làm tổ ngay giữa lối mòn",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Nhện khổng lồ giăng tơ kín khe núi",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Dryad giận dữ vì cây của nàng bị chặt",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Đội tuần tra goblin cưỡi sói",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Vệ binh thành phố đã bị mua chuộc",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Bảo vệ hội quán chỉ cho hội viên vào",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Bà chủ nhà trọ chặn đường lên tầng trên",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Băng côn đồ thu phí qua cầu",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

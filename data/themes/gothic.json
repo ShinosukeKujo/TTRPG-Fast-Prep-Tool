@@ -1,0 +1,118 @@
+{
+ "id": "gothic",
+ "name": "Kinh dị Gothic",
+ "color": "#5b3a6e",
+ "icon": "🦇",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Quản gia không đầu mời khách vào lâu đài",
+   "room": 1
+  },
+  {
+   "text": "Cổng nghĩa trang khóa bằng ổ khóa xương",
+   "room": 1
+  },
+  {
+   "text": "Chó săn ma tuần quanh trang viên",
+   "room": 1
+  },
+  {
+   "text": "Bữa tối với gia đình ma cà rồng, phải giữ phép lịch sự",
+   "room": 2
+  },
+  {
+   "text": "Bức chân dung đổi nét mặt khi có người nói dối",
+   "room": 2
+  },
+  {
+   "text": "Giải mã nhật ký của vị bác sĩ điên",
+   "room": 2
+  },
+  {
+   "text": "Tấm gương nuốt một nhân vật, thả ra bản sao",
+   "room": 3
+  },
+  {
+   "text": "Người đồng hành là người sói, trăng sắp tròn",
+   "room": 3
+  },
+  {
+   "text": "Chuông nhà thờ điểm 13 tiếng, xác chết thức dậy",
+   "room": 3
+  },
+  {
+   "text": "Bá tước ma cà rồng trong hầm rượu",
+   "room": 4
+  },
+  {
+   "text": "Quái vật khâu từ xác trong phòng thí nghiệm sấm sét",
+   "room": 4
+  },
+  {
+   "text": "Phù thủy già nhập vào một đứa trẻ",
+   "room": 4
+  },
+  {
+   "text": "Nhẫn huyết thống chứng minh quyền thừa kế",
+   "room": 5
+  },
+  {
+   "text": "Một nhân vật mang dòng máu của lâu đài",
+   "room": 5
+  },
+  {
+   "text": "Mặt trời đã mọc nhưng sương mù không tan",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "ma cà rồng",
+   "người sói",
+   "dơi khổng lồ",
+   "quái vật khâu xác",
+   "hồn ma",
+   "gargoyle"
+  ],
+  "dia_diem": [
+   "lâu đài",
+   "hầm rượu",
+   "nhà nguyện",
+   "nghĩa trang",
+   "tháp chuông",
+   "phòng thí nghiệm"
+  ],
+  "ly_do": [
+   "lời nguyền của dòng họ chưa dứt",
+   "bá tước đang khát máu",
+   "cô dâu bị giết trong đêm cưới",
+   "bác sĩ điên chưa hoàn thành thí nghiệm",
+   "trăng máu sắp lên",
+   "di chúc bị giả mạo"
+  ],
+  "vat_pham": [
+   "nhẫn huyết thống",
+   "cây nến đen",
+   "chiếc gương bạc",
+   "cuốn nhật ký",
+   "chìa khóa xương",
+   "chuỗi tràng hạt"
+  ],
+  "nhan_vat": [
+   "quản gia",
+   "bá tước",
+   "nữ hầu câm",
+   "thợ săn quỷ",
+   "linh mục say rượu",
+   "bà góa"
+  ],
+  "hien_tuong": [
+   "sấm sét đánh trúng tháp",
+   "sương mù dày đặc",
+   "chuông điểm 13 tiếng",
+   "mọi ngọn nến tắt",
+   "tiếng đàn organ tự vang"
+  ]
+ }
+}

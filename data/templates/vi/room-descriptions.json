@@ -1,0 +1,23 @@
+{
+  "_ghi_chu": "Đoạn văn mẫu mô tả phòng. Biến là loại khe: {look}, {guardian}, {obstacle}, {challenge}, {trick}, {cost}, {confrontation}, {terrain}, {reward}, {twist}, {scene}, {villain}, {hook}.",
+  "entrance": [
+    "Trước mặt các bạn: {look}. {guardian}. Không ai khác vào được, vì {obstacle}. Thêm vào đó: {scene}.",
+    "Các bạn tới nơi. {look}. Chặn lối là {guardian}, và còn một trở ngại: {obstacle}. Chi tiết đáng chú ý: {scene}."
+  ],
+  "puzzle": [
+    "Căn phòng thứ hai đặt ra thử thách: {challenge}. Gợi ý không khí: {scene}.",
+    "Không có kẻ thù nào ở đây, chỉ có thử thách: {challenge}. Xung quanh: {scene}."
+  ],
+  "setback": [
+    "Mọi thứ đi sai: {trick}. Cái giá phải trả: {cost}. Thêm vào đó: {scene}.",
+    "Đúng lúc nhóm tưởng đã an toàn: {trick}. Hậu quả: {cost}. Dấu hiệu: {scene}."
+  ],
+  "climax": [
+    "Cuộc đối đầu với {villain}: {confrontation}. Địa hình: {terrain}. Tình tiết: {scene}.",
+    "Đây là trận quyết định. {confrontation}, trong khi {terrain}. Đừng quên: {scene}."
+  ],
+  "reward": [
+    "Phần thưởng: {reward}. Nhưng rồi sự thật lộ ra: {twist}. Chi tiết: {scene}.",
+    "Nhóm nhận được {reward}. Bất ngờ: {twist}. Gợi mở: {scene}."
+  ]
+}

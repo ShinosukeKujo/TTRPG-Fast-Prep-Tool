@@ -1,0 +1,106 @@
+{
+ "id": "trick",
+ "name": "Mánh khóe",
+ "slot": "trick",
+ "room": 3,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "NPC đồng hành là gián điệp của phản diện"
+  },
+  {
+   "text": "Kho báu là mồi nhử, phòng bắt đầu bịt kín"
+  },
+  {
+   "text": "Phản diện đã đi trước một bước"
+  },
+  {
+   "text": "Cổng dịch chuyển tách nhóm làm đôi"
+  },
+  {
+   "text": "Lời nguyền kích hoạt khi chạm vào bàn thờ"
+  },
+  {
+   "text": "Đường lui bị sập"
+  },
+  {
+   "text": "Tấm gương nuốt một nhân vật, thả ra bản sao"
+  },
+  {
+   "text": "Đồng minh mà nhóm vừa cứu quay sang cướp đồ"
+  },
+  {
+   "text": "Quan tài mở ra đều trống rỗng: người chết đã đi trước",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Nước thánh trong đền hóa ra là nước độc",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Chuông điểm 13 tiếng, mọi xác chết thức dậy",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Lối ra là một bức tranh vẽ giả",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Thời gian lệch, một đêm bằng một năm bên ngoài",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Một nhân vật bị đổi giọng nói lấy một chiếc lá",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Đám cháy rừng bùng lên, gió đổi chiều",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Lối về biến mất sau lưng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Nhóm bị bắt giam với tội danh giả",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Đồng minh bị ám sát ngay trước mắt",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Bằng chứng bị đánh tráo",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Cả khu phố bị phong tỏa, nhóm thành kẻ bị truy nã",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

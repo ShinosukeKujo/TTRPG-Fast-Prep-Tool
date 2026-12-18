@@ -1,0 +1,680 @@
+{
+ "source": "Tên quái từ SRD 5.1/5.2 (CC-BY-4.0). Thêm dòng mới theo cùng định dạng; env: crypt, forest, city, sea, underdark, planar.",
+ "monsters": [
+  {
+   "name": "Giant Rat",
+   "vi": "Chuột khổng lồ",
+   "cr": "1/8",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Kobold",
+   "vi": "Kobold",
+   "cr": "1/8",
+   "env": [
+    "crypt",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Bandit",
+   "vi": "Kẻ cướp",
+   "cr": "1/8",
+   "env": [
+    "forest",
+    "city",
+    "sea"
+   ]
+  },
+  {
+   "name": "Cultist",
+   "vi": "Giáo đồ",
+   "cr": "1/8",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Guard",
+   "vi": "Lính gác",
+   "cr": "1/8",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Twig Blight",
+   "vi": "Cành héo sống",
+   "cr": "1/8",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Merfolk",
+   "vi": "Người cá",
+   "cr": "1/8",
+   "env": [
+    "sea"
+   ]
+  },
+  {
+   "name": "Goblin",
+   "vi": "Goblin",
+   "cr": "1/4",
+   "env": [
+    "forest",
+    "crypt",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Skeleton",
+   "vi": "Bộ xương",
+   "cr": "1/4",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Zombie",
+   "vi": "Xác sống",
+   "cr": "1/4",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Wolf",
+   "vi": "Sói",
+   "cr": "1/4",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Swarm of Rats",
+   "vi": "Bầy chuột",
+   "cr": "1/4",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Needle Blight",
+   "vi": "Gai héo sống",
+   "cr": "1/4",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Blink Dog",
+   "vi": "Chó chớp",
+   "cr": "1/4",
+   "env": [
+    "forest",
+    "planar"
+   ]
+  },
+  {
+   "name": "Sprite",
+   "vi": "Tiên tí hon",
+   "cr": "1/4",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Thug",
+   "vi": "Côn đồ",
+   "cr": "1/2",
+   "env": [
+    "city",
+    "sea"
+   ]
+  },
+  {
+   "name": "Orc",
+   "vi": "Orc",
+   "cr": "1/2",
+   "env": [
+    "forest",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Hobgoblin",
+   "vi": "Hobgoblin",
+   "cr": "1/2",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Shadow",
+   "vi": "Bóng ma",
+   "cr": "1/2",
+   "env": [
+    "crypt",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Rust Monster",
+   "vi": "Quái gỉ sét",
+   "cr": "1/2",
+   "env": [
+    "underdark"
+   ]
+  },
+  {
+   "name": "Satyr",
+   "vi": "Satyr",
+   "cr": "1/2",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Vine Blight",
+   "vi": "Dây leo héo sống",
+   "cr": "1/2",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Sahuagin",
+   "vi": "Sahuagin",
+   "cr": "1/2",
+   "env": [
+    "sea"
+   ]
+  },
+  {
+   "name": "Ghoul",
+   "vi": "Ghoul",
+   "cr": "1",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Bugbear",
+   "vi": "Bugbear",
+   "cr": "1",
+   "env": [
+    "forest",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Dire Wolf",
+   "vi": "Sói dữ",
+   "cr": "1",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Giant Spider",
+   "vi": "Nhện khổng lồ",
+   "cr": "1",
+   "env": [
+    "forest",
+    "underdark",
+    "crypt"
+   ]
+  },
+  {
+   "name": "Specter",
+   "vi": "Oan hồn",
+   "cr": "1",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Spy",
+   "vi": "Gián điệp",
+   "cr": "1",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Dryad",
+   "vi": "Dryad",
+   "cr": "1",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Ghast",
+   "vi": "Ghast",
+   "cr": "2",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Ogre",
+   "vi": "Ogre",
+   "cr": "2",
+   "env": [
+    "forest",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Gargoyle",
+   "vi": "Gargoyle",
+   "cr": "2",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Bandit Captain",
+   "vi": "Thủ lĩnh cướp",
+   "cr": "2",
+   "env": [
+    "forest",
+    "city",
+    "sea"
+   ]
+  },
+  {
+   "name": "Cult Fanatic",
+   "vi": "Giáo đồ cuồng tín",
+   "cr": "2",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Will-o'-Wisp",
+   "vi": "Ma trơi",
+   "cr": "2",
+   "env": [
+    "forest",
+    "crypt"
+   ]
+  },
+  {
+   "name": "Mimic",
+   "vi": "Mimic",
+   "cr": "2",
+   "env": [
+    "crypt",
+    "underdark",
+    "city"
+   ]
+  },
+  {
+   "name": "Gelatinous Cube",
+   "vi": "Khối thạch",
+   "cr": "2",
+   "env": [
+    "crypt",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Ochre Jelly",
+   "vi": "Thạch vàng",
+   "cr": "2",
+   "env": [
+    "underdark"
+   ]
+  },
+  {
+   "name": "Awakened Tree",
+   "vi": "Cây thức tỉnh",
+   "cr": "2",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Plesiosaurus",
+   "vi": "Thằn lằn cổ dài",
+   "cr": "2",
+   "env": [
+    "sea"
+   ]
+  },
+  {
+   "name": "Owlbear",
+   "vi": "Gấu cú",
+   "cr": "3",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Wight",
+   "vi": "Wight",
+   "cr": "3",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Veteran",
+   "vi": "Cựu binh",
+   "cr": "3",
+   "env": [
+    "city",
+    "sea"
+   ]
+  },
+  {
+   "name": "Mummy",
+   "vi": "Xác ướp",
+   "cr": "3",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Werewolf",
+   "vi": "Người sói",
+   "cr": "3",
+   "env": [
+    "forest",
+    "city"
+   ]
+  },
+  {
+   "name": "Basilisk",
+   "vi": "Basilisk",
+   "cr": "3",
+   "env": [
+    "underdark"
+   ]
+  },
+  {
+   "name": "Green Hag",
+   "vi": "Hag xanh",
+   "cr": "3",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Doppelganger",
+   "vi": "Kẻ đội lốt",
+   "cr": "3",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Knight",
+   "vi": "Hiệp sĩ",
+   "cr": "3",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Ghost",
+   "vi": "Hồn ma",
+   "cr": "4",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Banshee",
+   "vi": "Banshee",
+   "cr": "4",
+   "env": [
+    "crypt",
+    "forest"
+   ]
+  },
+  {
+   "name": "Wraith",
+   "vi": "Wraith",
+   "cr": "5",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Troll",
+   "vi": "Troll",
+   "cr": "5",
+   "env": [
+    "forest",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Flesh Golem",
+   "vi": "Golem thịt",
+   "cr": "5",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Gladiator",
+   "vi": "Đấu sĩ",
+   "cr": "5",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Night Hag",
+   "vi": "Hag bóng đêm",
+   "cr": "5",
+   "env": [
+    "planar",
+    "forest"
+   ]
+  },
+  {
+   "name": "Vampire Spawn",
+   "vi": "Ma cà rồng con",
+   "cr": "5",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Water Elemental",
+   "vi": "Nguyên tố nước",
+   "cr": "5",
+   "env": [
+    "sea",
+    "planar"
+   ]
+  },
+  {
+   "name": "Mage",
+   "vi": "Pháp sư",
+   "cr": "6",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Wyvern",
+   "vi": "Wyvern",
+   "cr": "6",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Chimera",
+   "vi": "Chimera",
+   "cr": "6",
+   "env": [
+    "planar",
+    "forest"
+   ]
+  },
+  {
+   "name": "Stone Giant",
+   "vi": "Người khổng lồ đá",
+   "cr": "7",
+   "env": [
+    "underdark"
+   ]
+  },
+  {
+   "name": "Young Black Dragon",
+   "vi": "Rồng đen non",
+   "cr": "7",
+   "env": [
+    "forest",
+    "crypt"
+   ]
+  },
+  {
+   "name": "Assassin",
+   "vi": "Sát thủ",
+   "cr": "8",
+   "env": [
+    "city"
+   ]
+  },
+  {
+   "name": "Hydra",
+   "vi": "Hydra",
+   "cr": "8",
+   "env": [
+    "sea",
+    "forest"
+   ]
+  },
+  {
+   "name": "Young Green Dragon",
+   "vi": "Rồng xanh lá non",
+   "cr": "8",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Clay Golem",
+   "vi": "Golem đất sét",
+   "cr": "9",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Treant",
+   "vi": "Treant",
+   "cr": "9",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Stone Golem",
+   "vi": "Golem đá",
+   "cr": "10",
+   "env": [
+    "crypt",
+    "underdark"
+   ]
+  },
+  {
+   "name": "Young Red Dragon",
+   "vi": "Rồng đỏ non",
+   "cr": "10",
+   "env": [
+    "underdark",
+    "planar"
+   ]
+  },
+  {
+   "name": "Aboleth",
+   "vi": "Aboleth",
+   "cr": "10",
+   "env": [
+    "underdark",
+    "sea"
+   ]
+  },
+  {
+   "name": "Vampire",
+   "vi": "Ma cà rồng",
+   "cr": "13",
+   "env": [
+    "crypt",
+    "city"
+   ]
+  },
+  {
+   "name": "Storm Giant",
+   "vi": "Người khổng lồ bão",
+   "cr": "13",
+   "env": [
+    "sea"
+   ]
+  },
+  {
+   "name": "Adult Green Dragon",
+   "vi": "Rồng xanh lá trưởng thành",
+   "cr": "15",
+   "env": [
+    "forest"
+   ]
+  },
+  {
+   "name": "Mummy Lord",
+   "vi": "Chúa xác ướp",
+   "cr": "15",
+   "env": [
+    "crypt"
+   ]
+  },
+  {
+   "name": "Adult Red Dragon",
+   "vi": "Rồng đỏ trưởng thành",
+   "cr": "17",
+   "env": [
+    "underdark",
+    "planar"
+   ]
+  },
+  {
+   "name": "Lich",
+   "vi": "Lich",
+   "cr": "21",
+   "env": [
+    "crypt",
+    "planar"
+   ]
+  },
+  {
+   "name": "Kraken",
+   "vi": "Kraken",
+   "cr": "23",
+   "env": [
+    "sea"
+   ]
+  }
+ ]
+}

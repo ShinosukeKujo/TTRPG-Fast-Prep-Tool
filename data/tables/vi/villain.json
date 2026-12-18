@@ -1,0 +1,106 @@
+{
+ "id": "villain",
+ "name": "Phản diện",
+ "slot": "villain",
+ "room": "common",
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Morvane, pháp sư bị trục xuất khỏi học viện"
+  },
+  {
+   "text": "Bà Ký, mụ phù thủy giả làm bà lang tốt bụng"
+  },
+  {
+   "text": "Hiệp sĩ Aldric, người bảo hộ đã sa ngã"
+  },
+  {
+   "text": "Thầy cả của giáo phái Mắt Rắn"
+  },
+  {
+   "text": "Kẻ Không Tên, hồn ma mang lời thề chưa trả"
+  },
+  {
+   "text": "Thủ lĩnh băng cướp Răng Sắt"
+  },
+  {
+   "text": "Một con rồng non tham lam và tự ái"
+  },
+  {
+   "text": "Nhà giả kim Vesper, kẻ muốn sống mãi"
+  },
+  {
+   "text": "Chúa tể xương khô ngự trên ngai bằng quan tài",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Nữ tư tế của thần chết đã phản bội đền thờ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Bá tước ma cà rồng ngủ quên ba trăm năm",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Kẻ giữ mộ đã ký khế ước với bóng tối",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hag Mẹ Rêu, kẻ trao đổi ký ức lấy điều ước",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Thủ lĩnh người sói muốn đòi lại rừng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Druid lưu đày coi loài người là sâu bệnh",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Vua yêu tinh mất ngai, đang lập triều đình mới",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Ông trùm phường hội trộm cắp đeo mặt nạ bạc",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Thị trưởng mua chuộc cả đội vệ binh",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Kẻ đội lốt đã thay chỗ một thành viên hội đồng",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Thương nhân nô lệ núp bóng hội từ thiện",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

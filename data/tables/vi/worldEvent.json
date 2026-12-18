@@ -1,0 +1,58 @@
+{
+ "id": "worldEvent",
+ "name": "Sự kiện thế giới",
+ "slot": "worldEvent",
+ "room": "campaign",
+ "die": "d16",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Một ngôi làng gần đó bị bỏ trống chỉ sau một đêm"
+  },
+  {
+   "text": "Giá bánh mì tăng gấp ba, dân bắt đầu bạo động"
+  },
+  {
+   "text": "Một phe phái công khai treo thưởng cho đầu của nhóm"
+  },
+  {
+   "text": "Nhật thực kéo dài cả buổi chiều"
+  },
+  {
+   "text": "Bệnh dịch lạ lan theo đường buôn"
+  },
+  {
+   "text": "Vị vua tuyên bố thiết quân luật"
+  },
+  {
+   "text": "Một con rồng được thấy bay qua kinh thành"
+  },
+  {
+   "text": "Tay sai của phản diện chiếm một pháo đài biên giới"
+  },
+  {
+   "text": "Các đền thờ đồng loạt mất phép chữa lành"
+  },
+  {
+   "text": "Lễ hội lớn sắp diễn ra, cả vùng đổ về thành phố"
+  },
+  {
+   "text": "Một đồng minh của nhóm biến mất"
+  },
+  {
+   "text": "Tin đồn: phản diện đã chết (sai)"
+  },
+  {
+   "text": "Lũ lớn cắt đứt con đường chính"
+  },
+  {
+   "text": "Một phe phái đề nghị liên minh với nhóm, kèm điều kiện"
+  },
+  {
+   "text": "Sao chổi đỏ xuất hiện trên bầu trời"
+  },
+  {
+   "text": "Một báu vật cổ được rao bán ở chợ đen"
+  }
+ ]
+}

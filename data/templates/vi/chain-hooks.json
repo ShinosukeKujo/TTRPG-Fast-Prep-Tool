@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Câu nối: twist phòng 5 của dungeon trước thành hook của dungeon sau. Biến: {twist}.",
+  "hooks": [
+    "Tiếp nối từ lần trước: {twist}. Nhóm phải lần theo dấu vết này.",
+    "Hệ quả của dungeon trước: {twist}. Giờ nhóm không thể đứng ngoài.",
+    "Tin dữ ập tới vì {twist}. Manh mối dẫn tới nơi tiếp theo."
+  ]
+}

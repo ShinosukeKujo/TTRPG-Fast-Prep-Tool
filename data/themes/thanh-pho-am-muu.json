@@ -1,0 +1,118 @@
+{
+ "id": "thanh-pho-am-muu",
+ "name": "Thành phố âm mưu",
+ "color": "#8a6d1f",
+ "icon": "🎭",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Bảo vệ hội quán chỉ cho hội viên vào",
+   "room": 1
+  },
+  {
+   "text": "Lính gác cống thành đã bị mua chuộc",
+   "room": 1
+  },
+  {
+   "text": "Bà chủ quán trọ chặn đường lên tầng trên",
+   "room": 1
+  },
+  {
+   "text": "Dạ hội hóa trang, tìm kẻ đeo mặt nạ bạc",
+   "room": 2
+  },
+  {
+   "text": "Thuyết phục hội đồng thương nhân",
+   "room": 2
+  },
+  {
+   "text": "Truy dấu một chuỗi thư nặc danh",
+   "room": 2
+  },
+  {
+   "text": "Nhóm bị bắt giam với tội danh giả",
+   "room": 3
+  },
+  {
+   "text": "Đồng minh bị ám sát ngay trước mắt",
+   "room": 3
+  },
+  {
+   "text": "Bằng chứng bị đánh tráo",
+   "room": 3
+  },
+  {
+   "text": "Rượt đuổi trên mái nhà dưới mưa",
+   "room": 4
+  },
+  {
+   "text": "Trùm băng đảng trong sòng bạc ngầm",
+   "room": 4
+  },
+  {
+   "text": "Sát thủ doppelganger giữa lễ đăng quang",
+   "room": 4
+  },
+  {
+   "text": "Sổ đen ghi tên các quan tham",
+   "room": 5
+  },
+  {
+   "text": "Một ghế trong hội đồng thành phố",
+   "room": 5
+  },
+  {
+   "text": "Kẻ đáng nghi nhất hóa ra vô tội",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "sát thủ",
+   "kẻ đội lốt",
+   "chó săn của vệ binh",
+   "băng côn đồ",
+   "gián điệp",
+   "pháp sư thuê"
+  ],
+  "dia_diem": [
+   "sòng bạc ngầm",
+   "hội quán",
+   "dinh thị trưởng",
+   "chợ đêm",
+   "cống ngầm",
+   "nhà đấu giá"
+  ],
+  "ly_do": [
+   "hội đồng sắp bỏ phiếu",
+   "di chúc của lão thương gia bị giấu",
+   "vệ binh đã bị mua chuộc",
+   "một vụ ám sát đang được lên kế hoạch",
+   "phường trộm muốn trả thù",
+   "lễ đăng quang sắp diễn ra"
+  ],
+  "vat_pham": [
+   "sổ đen",
+   "ấn tín",
+   "mặt nạ bạc",
+   "lá thư nặc danh",
+   "chìa khóa két",
+   "giấy thông hành"
+  ],
+  "nhan_vat": [
+   "ông trùm",
+   "thị trưởng",
+   "bà chủ quán trọ",
+   "thám tử",
+   "ca nương",
+   "viên đội trưởng vệ binh"
+  ],
+  "hien_tuong": [
+   "chuông báo cháy vang lên",
+   "mưa lớn giữa đêm",
+   "cả khu bị phong tỏa",
+   "đám đông bạo động",
+   "đèn đường tắt hết"
+  ]
+ }
+}

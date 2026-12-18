@@ -1,0 +1,106 @@
+{
+ "id": "reward",
+ "name": "Phần thưởng",
+ "slot": "reward",
+ "room": 5,
+ "die": "d20",
+ "lang": "vi",
+ "entries": [
+  {
+   "text": "Vũ khí phép có ý thức riêng"
+  },
+  {
+   "text": "Bản đồ dẫn tới dungeon tiếp theo"
+  },
+  {
+   "text": "Ân huệ của một phe phái"
+  },
+  {
+   "text": "Vàng và đá quý theo bảng phần thưởng của hệ luật"
+  },
+  {
+   "text": "Một đồng minh mới gia nhập"
+  },
+  {
+   "text": "Bí mật về quá khứ của một nhân vật"
+  },
+  {
+   "text": "Một con thú cưỡi trung thành"
+  },
+  {
+   "text": "Chìa khóa mở một cánh cửa mà nhóm từng thấy"
+  },
+  {
+   "text": "Thanh kiếm của vị anh hùng được chôn ở đây",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Cuốn sổ ghi tên những kẻ đã bán linh hồn",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Một hồn ma tốt bụng đi theo nhóm làm người dẫn đường",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Ấn tín giáo hội cho phép vào mọi đền thờ",
+   "tags": [
+    "env:crypt"
+   ]
+  },
+  {
+   "text": "Hạt giống cây ước nguyện",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Một ân huệ của tiên tộc",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Áo choàng lá giúp ẩn mình trong rừng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Lời chúc phúc của thần rừng",
+   "tags": [
+    "env:forest"
+   ]
+  },
+  {
+   "text": "Một căn nhà trong thành phố",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Sổ đen ghi tên các quan tham",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Một ghế trong hội đồng thành phố",
+   "tags": [
+    "env:city"
+   ]
+  },
+  {
+   "text": "Giấy thông hành của nhà vua",
+   "tags": [
+    "env:city"
+   ]
+  }
+ ]
+}

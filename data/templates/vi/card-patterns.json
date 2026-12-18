@@ -1,0 +1,37 @@
+{
+  "_ghi_chu": "Mẫu câu cho nút 'Gen thêm thẻ'. Biến lấy từ mục words của từng chủ đề: {sinh_vat}, {dia_diem}, {ly_do}, {vat_pham}, {nhan_vat}, {hien_tuong}.",
+  "1": [
+    "{sinh_vat} canh {dia_diem} vì {ly_do}",
+    "{nhan_vat} chặn lối vào {dia_diem}, đòi {vat_pham}",
+    "{hien_tuong} che kín lối vào {dia_diem}",
+    "Lối vào {dia_diem} chỉ mở cho người mang {vat_pham}",
+    "Một bầy {sinh_vat} làm tổ ngay trước {dia_diem}"
+  ],
+  "2": [
+    "{nhan_vat} đòi nhóm giải một câu đố về {vat_pham}",
+    "Thuyết phục {nhan_vat} rằng {ly_do}",
+    "Tìm ra ai đã lấy {vat_pham} trong {dia_diem}",
+    "Thương lượng với {sinh_vat} để đi qua {dia_diem}",
+    "Phân xử tranh chấp giữa {nhan_vat} và {sinh_vat}"
+  ],
+  "3": [
+    "{hien_tuong} ngay khi nhóm chạm vào {vat_pham}",
+    "{nhan_vat} hóa ra phục vụ {sinh_vat}",
+    "{dia_diem} bắt đầu sụp, {sinh_vat} tràn ra",
+    "{vat_pham} là đồ giả, đồ thật đã ở trong tay {nhan_vat}",
+    "Nhóm bị dụ vào {dia_diem} đúng lúc {hien_tuong}"
+  ],
+  "4": [
+    "{sinh_vat} khổng lồ thức giấc trong {dia_diem}",
+    "{nhan_vat} triệu hồi {sinh_vat} giữa lúc {hien_tuong}",
+    "Trận chiến trong {dia_diem} khi {hien_tuong}",
+    "{nhan_vat} dùng {vat_pham} để điều khiển {sinh_vat}"
+  ],
+  "5": [
+    "{vat_pham} mang một sức mạnh không ai ngờ",
+    "{nhan_vat} hóa ra là người đã thuê nhóm",
+    "Sự thật được hé lộ: {ly_do}",
+    "{vat_pham} dẫn tới {dia_diem} tiếp theo",
+    "{sinh_vat} trở thành đồng minh của nhóm"
+  ]
+}

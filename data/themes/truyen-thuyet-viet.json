@@ -1,0 +1,118 @@
+{
+ "id": "truyen-thuyet-viet",
+ "name": "Truyền thuyết Việt",
+ "color": "#b5452b",
+ "icon": "🏮",
+ "lang": "vi",
+ "cards": [
+  {
+   "text": "Tượng Hộ Pháp đá trước miếu chỉ cho người thật thà đi qua",
+   "room": 1
+  },
+  {
+   "text": "Đàn quạ đen canh cổng làng bỏ hoang",
+   "room": 1
+  },
+  {
+   "text": "Bà lái đò trên sông Âm đòi một kỷ niệm làm tiền đò",
+   "room": 1
+  },
+  {
+   "text": "Câu đối khuyết vế, đối đúng thì cửa mở",
+   "room": 2
+  },
+  {
+   "text": "Thần cây đa đòi nghe một chuyện chưa ai từng kể",
+   "room": 2
+  },
+  {
+   "text": "Phân xử vụ tranh chấp giữa hai hồn ma trong miếu",
+   "room": 2
+  },
+  {
+   "text": "Ma da kéo một người xuống giếng",
+   "room": 3
+  },
+  {
+   "text": "Đứa trẻ dẫn đường hóa ra là ma Lai tách đầu bay đêm",
+   "room": 3
+  },
+  {
+   "text": "Đèn lồng tắt, cả nhóm lạc vào phiên chợ âm phủ",
+   "room": 3
+  },
+  {
+   "text": "Thuồng luồng thức giấc trong đầm",
+   "room": 4
+  },
+  {
+   "text": "Hồ ly chín đuôi lộ nguyên hình giữa đám cưới",
+   "room": 4
+  },
+  {
+   "text": "Thầy pháp tà phái gọi âm binh",
+   "room": 4
+  },
+  {
+   "text": "Thanh gươm báu đòi được trả về hồ",
+   "room": 5
+  },
+  {
+   "text": "Người thuê nhóm chính là thổ công bị lãng quên",
+   "room": 5
+  },
+  {
+   "text": "Ngọc rết giải được mọi loại độc",
+   "room": 5
+  }
+ ],
+ "words": {
+  "sinh_vat": [
+   "thuồng luồng",
+   "ma da",
+   "hồ ly",
+   "quạ thần",
+   "rắn thần",
+   "âm binh"
+  ],
+  "dia_diem": [
+   "miếu làng",
+   "giếng cổ",
+   "đầm sen",
+   "bến đò",
+   "đình làng",
+   "rừng tre"
+  ],
+  "ly_do": [
+   "lời thề với Long Vương chưa trả",
+   "thổ công bị lãng quên",
+   "oan hồn chưa được siêu thoát",
+   "làng phạm lễ cúng rằm",
+   "ngọc báu bị đánh cắp",
+   "cây đa bị chặt"
+  ],
+  "vat_pham": [
+   "ngọc rết",
+   "nén nhang trầm",
+   "chiếc nón quai thao",
+   "lá bùa đỏ",
+   "thanh gươm báu",
+   "trống đồng"
+  ],
+  "nhan_vat": [
+   "bà lái đò",
+   "thầy pháp",
+   "cô đồng",
+   "ông từ giữ đền",
+   "đứa trẻ chăn trâu",
+   "thổ công"
+  ],
+  "hien_tuong": [
+   "đèn lồng tắt cả loạt",
+   "sương mù trắng phủ đầm",
+   "tiếng trống đồng vang dưới đất",
+   "mưa máu",
+   "gió âm thổi ngược"
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+data/saves/*
+!data/saves/.gitkeep
+data/prefs.json
+data/my-cards.json
+.DS_Store

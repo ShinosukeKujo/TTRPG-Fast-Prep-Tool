@@ -1,0 +1,25 @@
+{
+  "name": "Daggerheart",
+  "source": "Daggerheart SRD, phần Using Adversaries. Dùng theo Darrington Press Community Gaming License.",
+  "levelMax": 10,
+  "tiers": [
+    { "tier": 1, "min": 1, "max": 1 },
+    { "tier": 2, "min": 2, "max": 4 },
+    { "tier": 3, "min": 5, "max": 7 },
+    { "tier": 4, "min": 8, "max": 10 }
+  ],
+  "base": { "perPc": 3, "flat": 2 },
+  "adjust": { "easy": -1, "medium": 0, "hard": 2, "deadly": 0 },
+  "deadlyNote": "Chết người = +2 (trận khó hơn) và −2 vì cộng +1d4 sát thương cho mọi adversary.",
+  "costs": {
+    "Minion": 1, "Social": 1, "Support": 1, "Standard": 2, "Horde": 2,
+    "Ranged": 2, "Skulk": 2, "Leader": 3, "Bruiser": 4, "Solo": 5
+  },
+  "mix": {
+    "easy":   { "anchor": [], "fill": ["Minion", "Standard"] },
+    "medium": { "anchor": [], "fill": ["Standard", "Skulk", "Ranged", "Support"] },
+    "hard":   { "anchor": ["Leader", "Bruiser"], "fill": ["Standard", "Skulk", "Ranged", "Minion"] },
+    "deadly": { "anchor": ["Solo"], "fill": ["Standard", "Minion", "Support"] }
+  },
+  "puzzleFill": ["Social", "Support"]
+}
